@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Button({ children, href, variant = 'primary' }) {
   const base =
     'inline-block rounded-full px-6 py-3 text-sm font-semibold transition duration-300'
@@ -9,8 +11,18 @@ function Button({ children, href, variant = 'primary' }) {
       'border border-neon/60 text-white hover:bg-neon/20 hover:border-neon',
   }
 
+  const className = `${base} ${styles[variant]}`
+
+  if (href.startsWith('/')) {
+    return (
+      <Link to={href} className={className}>
+        {children}
+      </Link>
+    )
+  }
+
   return (
-    <a href={href} className={`${base} ${styles[variant]}`}>
+    <a href={href} className={className}>
       {children}
     </a>
   )

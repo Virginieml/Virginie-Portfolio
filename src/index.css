@@ -1,4 +1,5 @@
 @import "tailwindcss";
+
 @theme {
   --color-navy: #0a0f24;
   --color-ink: #05070f;
@@ -18,4 +19,29 @@ body {
   background-color: var(--color-ink);
   color: white;
   font-family: var(--font-sans);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+.animate-page {
+  animation: page-in 0.5s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-page {
+    animation: none;
+  }
 }
