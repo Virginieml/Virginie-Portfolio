@@ -1,6 +1,5 @@
-import { ChevronDown, MousePointer2, Settings, Sparkles } from 'lucide-react'
+import { MousePointer2, Settings, Sparkles } from 'lucide-react'
 import Button from '../components/Button'
-import { Link } from 'react-router-dom'
 
 const chips = [
   { label: '</>', className: 'top-2 -right-2', delay: '0s' },
@@ -39,19 +38,11 @@ function Home() {
             solutions.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-  <Button href="/projects">Explore My Work</Button>
-  <Button href="/contact" variant="outline">
-    Let&apos;s Work Together
-  </Button>
-</div>
-
-          <Link
-  to="/about"
-  aria-label="Go to About page"
-  className="mt-12 inline-flex h-14 w-14 items-center justify-center rounded-full bg-electric transition hover:shadow-[0_0_25px_rgba(47,107,255,0.6)]"
->
-  <ChevronDown size={26} className="animate-float" />
-</Link>
+            <Button href="/projects">Explore My Work</Button>
+            <Button href="/contact" variant="outline">
+              Let&apos;s Work Together
+            </Button>
+          </div>
         </div>
 
         {/* Portrait side */}
