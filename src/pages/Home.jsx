@@ -19,7 +19,7 @@ function Home() {
       <div className="pointer-events-none absolute -top-20 -left-20 h-96 w-96 rounded-full bg-electric/20 blur-3xl" />
       <div className="pointer-events-none absolute right-0 bottom-0 h-96 w-96 rounded-full bg-neon/20 blur-3xl" />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-16 md:grid-cols-2">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2 lg:gap-16">
         {/* Text side */}
         <div>
           <p className="mb-4 text-sm font-semibold tracking-widest text-electric">
@@ -46,7 +46,7 @@ function Home() {
         </div>
 
         {/* Portrait side */}
-        <div className="relative mx-auto w-72 sm:w-80 md:w-96">
+        <div className="relative mx-auto w-72 sm:w-80 md:w-72 lg:w-96">
           {/* Glow behind the circle */}
           <div className="absolute -inset-3 rounded-full bg-gradient-to-br from-electric to-neon opacity-60 blur-2xl" />
 
